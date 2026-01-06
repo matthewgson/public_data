@@ -1,0 +1,171 @@
+Account,Category,Year,M_USD
+Net Income/Starting Line,Operating Activities,09,19658
+Net Income/Starting Line,Operating Activities,10,31398
+Net Income/Starting Line,Operating Activities,11,42206
+Net Income/Starting Line,Operating Activities,12,47681
+Net Income/Starting Line,Operating Activities,13,33448
+Net Income/Starting Line,Operating Activities,14,33615
+Net Income/Starting Line,Operating Activities,15,16551
+Net Income/Starting Line,Operating Activities,16,8375
+Net Income/Starting Line,Operating Activities,17,19848
+Net Income/Starting Line,Operating Activities,18,21421
+Depreciation & Amortization,Operating Activities,09,11917
+Depreciation & Amortization,Operating Activities,10,14760
+Depreciation & Amortization,Operating Activities,11,15583
+Depreciation & Amortization,Operating Activities,12,15888
+Depreciation & Amortization,Operating Activities,13,17182
+Depreciation & Amortization,Operating Activities,14,17297
+Depreciation & Amortization,Operating Activities,15,18048
+Depreciation & Amortization,Operating Activities,16,22308
+Depreciation & Amortization,Operating Activities,17,19893
+Depreciation & Amortization,Operating Activities,18,18745
+Non-Cash Items,Operating Activities,09,-1474
+Non-Cash Items,Operating Activities,10,129
+Non-Cash Items,Operating Activities,11,262
+Non-Cash Items,Operating Activities,12,3313
+Non-Cash Items,Operating Activities,13,482
+Non-Cash Items,Operating Activities,14,3110
+Non-Cash Items,Operating Activities,15,-750
+Non-Cash Items,Operating Activities,16,-5313
+Non-Cash Items,Operating Activities,17,-7921
+Non-Cash Items,Operating Activities,18,-742
+Change in Working Capital,Operating Activities,09,-1663
+Change in Working Capital,Operating Activities,10,2126
+Change in Working Capital,Operating Activities,11,-2706
+Change in Working Capital,Operating Activities,12,-10712
+Change in Working Capital,Operating Activities,13,-6198
+Change in Working Capital,Operating Activities,14,-8906
+Change in Working Capital,Operating Activities,15,-3505
+Change in Working Capital,Operating Activities,16,-3288
+Change in Working Capital,Operating Activities,17,-1754
+Change in Working Capital,Operating Activities,18,-3410
+Cash from Operating Activities,Operating Activities,09,28438
+Cash from Operating Activities,Operating Activities,10,48413
+Cash from Operating Activities,Operating Activities,11,55345
+Cash from Operating Activities,Operating Activities,12,56170
+Cash from Operating Activities,Operating Activities,13,44914
+Cash from Operating Activities,Operating Activities,14,45116
+Cash from Operating Activities,Operating Activities,15,30344
+Cash from Operating Activities,Operating Activities,16,22082
+Cash from Operating Activities,Operating Activities,17,30066
+Cash from Operating Activities,Operating Activities,18,36014
+Change in Fixed Assets & Intangibles,Investing Activities,09,-22491
+Change in Fixed Assets & Intangibles,Investing Activities,10,-26871
+Change in Fixed Assets & Intangibles,Investing Activities,11,-30975
+Change in Fixed Assets & Intangibles,Investing Activities,12,-34271
+Change in Fixed Assets & Intangibles,Investing Activities,13,-33669
+Change in Fixed Assets & Intangibles,Investing Activities,14,-32952
+Change in Fixed Assets & Intangibles,Investing Activities,15,-26490
+Change in Fixed Assets & Intangibles,Investing Activities,16,-16163
+Change in Fixed Assets & Intangibles,Investing Activities,17,-15402
+Change in Fixed Assets & Intangibles,Investing Activities,18,-19574
+Net Change in Long Term Investment,Investing Activities,09,555
+Net Change in Long Term Investment,Investing Activities,10,140
+Net Change in Long Term Investment,Investing Activities,11,-80
+Net Change in Long Term Investment,Investing Activities,12,NA
+Net Change in Long Term Investment,Investing Activities,13,NA
+Net Change in Long Term Investment,Investing Activities,14,NA
+Net Change in Long Term Investment,Investing Activities,15,NA
+Net Change in Long Term Investment,Investing Activities,16,NA
+Net Change in Long Term Investment,Investing Activities,17,NA
+Net Change in Long Term Investment,Investing Activities,18,NA
+Other Investing Activities,Investing Activities,09,-483
+Other Investing Activities,Investing Activities,10,2527
+Other Investing Activities,Investing Activities,11,8890
+Other Investing Activities,Investing Activities,12,8670
+Other Investing Activities,Investing Activities,13,-532
+Other Investing Activities,Investing Activities,14,5977
+Other Investing Activities,Investing Activities,15,2666
+Other Investing Activities,Investing Activities,16,3760
+Other Investing Activities,Investing Activities,17,-328
+Other Investing Activities,Investing Activities,18,3128
+Cash from Investing Activities,Investing Activities,09,-22419
+Cash from Investing Activities,Investing Activities,10,-24204
+Cash from Investing Activities,Investing Activities,11,-22165
+Cash from Investing Activities,Investing Activities,12,-25601
+Cash from Investing Activities,Investing Activities,13,-34201
+Cash from Investing Activities,Investing Activities,14,-26975
+Cash from Investing Activities,Investing Activities,15,-23824
+Cash from Investing Activities,Investing Activities,16,-12403
+Cash from Investing Activities,Investing Activities,17,-15730
+Cash from Investing Activities,Investing Activities,18,-16446
+Dividends Paid,Financing Activities,09,-8023
+Dividends Paid,Financing Activities,10,-8498
+Dividends Paid,Financing Activities,11,-9020
+Dividends Paid,Financing Activities,12,-10092
+Dividends Paid,Financing Activities,13,-10875
+Dividends Paid,Financing Activities,14,-11568
+Dividends Paid,Financing Activities,15,-12090
+Dividends Paid,Financing Activities,16,-12453
+Dividends Paid,Financing Activities,17,-13001
+Dividends Paid,Financing Activities,18,-13798
+Cash From (Repayment of) Debt,Financing Activities,09,-153
+Cash From (Repayment of) Debt,Financing Activities,10,-6210
+Cash From (Repayment of) Debt,Financing Activities,11,1957
+Cash From (Repayment of) Debt,Financing Activities,12,-2908
+Cash From (Repayment of) Debt,Financing Activities,13,11604
+Cash From (Repayment of) Debt,Financing Activities,14,6966
+Cash From (Repayment of) Debt,Financing Activities,15,9255
+Cash From (Repayment of) Debt,Financing Activities,16,4293
+Cash From (Repayment of) Debt,Financing Activities,17,-1048
+Cash From (Repayment of) Debt,Financing Activities,18,-4925
+Cash From (Repurchase of) Equity,Financing Activities,09,-18951
+Cash From (Repurchase of) Equity,Financing Activities,10,-12050
+Cash From (Repurchase of) Equity,Financing Activities,11,-21131
+Cash From (Repurchase of) Equity,Financing Activities,12,-20875
+Cash From (Repurchase of) Equity,Financing Activities,13,-15948
+Cash From (Repurchase of) Equity,Financing Activities,14,-13153
+Cash From (Repurchase of) Equity,Financing Activities,15,-4034
+Cash From (Repurchase of) Equity,Financing Activities,16,-971
+Cash From (Repurchase of) Equity,Financing Activities,17,-747
+Cash From (Repurchase of) Equity,Financing Activities,18,-626
+Other Financing Activities,Financing Activities,09,-156
+Other Financing Activities,Financing Activities,10,-166
+Other Financing Activities,Financing Activities,11,-62
+Other Financing Activities,Financing Activities,12,7
+Other Financing Activities,Financing Activities,13,-257
+Other Financing Activities,Financing Activities,14,-133
+Other Financing Activities,Financing Activities,15,-168
+Other Financing Activities,Financing Activities,16,-162
+Other Financing Activities,Financing Activities,17,-334
+Other Financing Activities,Financing Activities,18,-97
+Cash from Financing Activities,Financing Activities,09,-27283
+Cash from Financing Activities,Financing Activities,10,-26924
+Cash from Financing Activities,Financing Activities,11,-28256
+Cash from Financing Activities,Financing Activities,12,-33868
+Cash from Financing Activities,Financing Activities,13,-15476
+Cash from Financing Activities,Financing Activities,14,-17888
+Cash from Financing Activities,Financing Activities,15,-7037
+Cash from Financing Activities,Financing Activities,16,-9293
+Cash from Financing Activities,Financing Activities,17,-15130
+Cash from Financing Activities,Financing Activities,18,-19446
+Net Cash Before FX,Other,09,-21264
+Net Cash Before FX,Other,10,-2715
+Net Cash Before FX,Other,11,4924
+Net Cash Before FX,Other,12,-3299
+Net Cash Before FX,Other,13,-4763
+Net Cash Before FX,Other,14,253
+Net Cash Before FX,Other,15,-517
+Net Cash Before FX,Other,16,386
+Net Cash Before FX,Other,17,-794
+Net Cash Before FX,Other,18,122
+Effect of Foreign Exchange Rates,Other,09,520
+Effect of Foreign Exchange Rates,Other,10,-153
+Effect of Foreign Exchange Rates,Other,11,-85
+Effect of Foreign Exchange Rates,Other,12,217
+Effect of Foreign Exchange Rates,Other,13,-175
+Effect of Foreign Exchange Rates,Other,14,-281
+Effect of Foreign Exchange Rates,Other,15,-394
+Effect of Foreign Exchange Rates,Other,16,-434
+Effect of Foreign Exchange Rates,Other,17,314
+Effect of Foreign Exchange Rates,Other,18,-257
+Net Changes in Cash,Other,09,-20744
+Net Changes in Cash,Other,10,-2868
+Net Changes in Cash,Other,11,4839
+Net Changes in Cash,Other,12,-3082
+Net Changes in Cash,Other,13,-4938
+Net Changes in Cash,Other,14,-28
+Net Changes in Cash,Other,15,-911
+Net Changes in Cash,Other,16,-48
+Net Changes in Cash,Other,17,-480
+Net Changes in Cash,Other,18,-135
